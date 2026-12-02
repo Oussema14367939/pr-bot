@@ -45,6 +45,6 @@ GitHub Actions repository secrets. Keep private keys and other credentials out
 of the repository history; revoking an exposed credential is not a substitute
 for removing it from the repository.
 
-For local development, create a `.env` file with the same required settings,
-install dependencies with `pip install -r requirements.txt`, initialize the
-database with `python init_db.py`, and start the API with `python run.py`.
+For local development, create a `.env` file with the required settings,
+install dependencies with `pip install -r requirements.txt`, and start the API
+with `python run.py`. The Flask app creates the database tables on startup.
