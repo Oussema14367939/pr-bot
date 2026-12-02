@@ -1,13 +1,16 @@
 # auth.py
 
+import os
 import jwt
 import time
 import requests
+from dotenv import load_dotenv
 
-# 🔧 Remplace par les vraies infos de ton app
-APP_ID = '1640744'  # ex: 123456
-INSTALLATION_ID = '76873413'  # ex: 789012
-PRIVATE_KEY_PATH = 'prhelper.2025-07-21.private-key.pem'  # le fichier téléchargé depuis GitHub
+load_dotenv()
+
+APP_ID = os.environ["APP_ID"]
+INSTALLATION_ID = os.environ["INSTALLATION_ID"]
+PRIVATE_KEY_PATH = os.environ["PRIVATE_KEY_PATH"]
 
 def generate_jwt(app_id, private_key_path):
     with open(private_key_path, 'r') as f:
